@@ -1230,7 +1230,9 @@ Provides direct access to local file systems with configurable permissions. Enab
 - [xxczaki/local-history-mcp](https://github.com/xxczaki/local-history/mcp) 📇 🏠 🍎 🪟 🐧  - MCP server for accessing VS Code/Cursor Local History
 
 ### 💰 <a name="finance--fintech"></a>Finance & Fintech
-- [0rkz/byte-mcp-server](https://github.com/0rkz/byte-mcp-server) 📇 ☁️  🏠 🍎 🪟 🐧
+- [0rkz/byte-mcp-server](https://github.com/0rkz/byte-mcp-server)
+[![0rkz/byte-mcp-server MCP server](https://glama.ai/mcp/servers/0rkz%2Fbyte-mcp-se
+  rver/badges/score.svg)](https://glama.ai/mcp/servers/0rkz%2Fbyte-mcp-server) 📇 ☁️  🏠 🍎 🪟 🐧
    - Per-byte data marketplace for AI agents on Arbitrum. Discover publishers,       
   evaluate on-chain Proof-of-Quality Score (PQS), subscribe + pay per request in USDC
    via x402 gateway. 13 tools, zero API keys.
